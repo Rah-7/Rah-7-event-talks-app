@@ -1,0 +1,175 @@
+
+    <!DOCTYPE html>
+    <html lang="en">
+    <head>
+      <meta charset="UTF-8">
+      <meta name="viewport" content="width=device-width, initial-scale=1.0">
+      <title>Tech Talks 2026</title>
+      <style>
+        body {
+          font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+          margin: 0;
+          padding: 0;
+          background-color: #f5f5f7;
+          color: #1d1d1f;
+        }
+        .container {
+          max-width: 900px;
+          margin: 0 auto;
+          padding: 20px;
+        }
+        header {
+          text-align: center;
+          margin-bottom: 40px;
+        }
+        header h1 {
+          font-size: 3em;
+          margin: 0;
+        }
+        header p {
+          font-size: 1.2em;
+          color: #6e6e73;
+        }
+        .search-container {
+          text-align: center;
+          margin-bottom: 20px;
+        }
+        #search {
+          width: 50%;
+          padding: 10px;
+          font-size: 1em;
+          border: 1px solid #ccc;
+          border-radius: 5px;
+        }
+        .schedule-item {
+          display: flex;
+          margin-bottom: 20px;
+          background-color: #fff;
+          border-radius: 10px;
+          box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+          overflow: hidden;
+        }
+        .schedule-item.break {
+          background-color: #e9ecef;
+        }
+        .time {
+          width: 150px;
+          text-align: center;
+          font-weight: bold;
+          padding: 20px;
+          background-color: #f0f0f0;
+        }
+        .talk-details {
+          padding: 20px;
+          flex-grow: 1;
+        }
+        .talk-details h3 {
+          margin-top: 0;
+        }
+        .speakers, .category, .description {
+          color: #555;
+        }
+      </style>
+    </head>
+    <body>
+      <div class="container">
+        <header>
+          <h1>Tech Talks 2026</h1>
+          <p>A 1-day event filled with technical talks.</p>
+        </header>
+        <div class="search-container">
+          <input type="text" id="search" placeholder="Search by category...">
+        </div>
+        <div id="schedule">
+          
+        <div class="schedule-item" data-category="javascript web development">
+          <div class="time">10:00 - 11:00</div>
+          <div class="talk-details">
+            <h3>The Future of JavaScript</h3>
+            <p class="speakers">By: John Doe</p>
+            <p class="category">Categories: JavaScript, Web Development</p>
+            <p class="description">An in-depth look at the upcoming features of JavaScript and how they will shape the future of web development.</p>
+          </div>
+        </div>
+      
+        <div class="schedule-item" data-category="css frontend">
+          <div class="time">11:10 - 12:10</div>
+          <div class="talk-details">
+            <h3>Advanced CSS Techniques</h3>
+            <p class="speakers">By: Jane Smith</p>
+            <p class="category">Categories: CSS, Frontend</p>
+            <p class="description">Learn about the latest CSS features and how to use them to create stunning and responsive layouts.</p>
+          </div>
+        </div>
+      
+        <div class="schedule-item" data-category="node.js backend api">
+          <div class="time">12:20 - 13:20</div>
+          <div class="talk-details">
+            <h3>Building Scalable APIs with Node.js</h3>
+            <p class="speakers">By: Peter Jones, Mary Johnson</p>
+            <p class="category">Categories: Node.js, Backend, API</p>
+            <p class="description">A comprehensive guide to building scalable and maintainable RESTful APIs with Node.js and Express.</p>
+          </div>
+        </div>
+      
+        <div class="schedule-item break">
+          <div class="time">13:20 - 14:20</div>
+          <div class="talk-details">
+            <h3>Lunch Break</h3>
+          </div>
+        </div>
+      
+        <div class="schedule-item" data-category="react javascript frontend">
+          <div class="time">14:20 - 15:20</div>
+          <div class="talk-details">
+            <h3>State Management in React</h3>
+            <p class="speakers">By: David Williams</p>
+            <p class="category">Categories: React, JavaScript, Frontend</p>
+            <p class="description">A deep dive into different state management solutions for React applications, including Redux and Context API.</p>
+          </div>
+        </div>
+      
+        <div class="schedule-item" data-category="devops docker kubernetes">
+          <div class="time">15:30 - 16:30</div>
+          <div class="talk-details">
+            <h3>Introduction to Docker and Kubernetes</h3>
+            <p class="speakers">By: Emily Brown</p>
+            <p class="category">Categories: DevOps, Docker, Kubernetes</p>
+            <p class="description">Learn the basics of containerization with Docker and orchestration with Kubernetes.</p>
+          </div>
+        </div>
+      
+        <div class="schedule-item" data-category="machine learning ai python">
+          <div class="time">16:40 - 17:40</div>
+          <div class="talk-details">
+            <h3>The Hitchhiker's Guide to Machine Learning</h3>
+            <p class="speakers">By: Michael Davis, Sarah Wilson</p>
+            <p class="category">Categories: Machine Learning, AI, Python</p>
+            <p class="description">An introductory session to the world of machine learning, covering the basic concepts and algorithms.</p>
+          </div>
+        </div>
+      
+        </div>
+      </div>
+      <script>
+        const searchInput = document.getElementById('search');
+        const scheduleItems = document.querySelectorAll('.schedule-item');
+
+        searchInput.addEventListener('input', (e) => {
+          const searchTerm = e.target.value.toLowerCase();
+          scheduleItems.forEach(item => {
+            if (item.classList.contains('break')) {
+              return;
+            }
+            const categories = item.dataset.category;
+            if (categories.includes(searchTerm)) {
+              item.style.display = 'flex';
+            } else {
+              item.style.display = 'none';
+            }
+          });
+        });
+      </script>
+    </body>
+    </html>
+  

@@ -1,0 +1,44 @@
+[
+  {
+    "title": "The Future of JavaScript",
+    "speakers": ["John Doe"],
+    "category": ["JavaScript", "Web Development"],
+    "duration": "1 hour",
+    "description": "An in-depth look at the upcoming features of JavaScript and how they will shape the future of web development."
+  },
+  {
+    "title": "Advanced CSS Techniques",
+    "speakers": ["Jane Smith"],
+    "category": ["CSS", "Frontend"],
+    "duration": "1 hour",
+    "description": "Learn about the latest CSS features and how to use them to create stunning and responsive layouts."
+  },
+  {
+    "title": "Building Scalable APIs with Node.js",
+    "speakers": ["Peter Jones", "Mary Johnson"],
+    "category": ["Node.js", "Backend", "API"],
+    "duration": "1 hour",
+    "description": "A comprehensive guide to building scalable and maintainable RESTful APIs with Node.js and Express."
+  },
+  {
+    "title": "State Management in React",
+    "speakers": ["David Williams"],
+    "category": ["React", "JavaScript", "Frontend"],
+    "duration": "1 hour",
+    "description": "A deep dive into different state management solutions for React applications, including Redux and Context API."
+  },
+  {
+    "title": "Introduction to Docker and Kubernetes",
+    "speakers": ["Emily Brown"],
+    "category": ["DevOps", "Docker", "Kubernetes"],
+    "duration": "1 hour",
+    "description": "Learn the basics of containerization with Docker and orchestration with Kubernetes."
+  },
+  {
+    "title": "The Hitchhiker's Guide to Machine Learning",
+    "speakers": ["Michael Davis", "Sarah Wilson"],
+    "category": ["Machine Learning", "AI", "Python"],
+    "duration": "1 hour",
+    "description": "An introductory session to the world of machine learning, covering the basic concepts and algorithms."
+  }
+]
